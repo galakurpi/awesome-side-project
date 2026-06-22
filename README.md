@@ -373,6 +373,10 @@ If you have found some great tool or app (😍), please, contribute to **Side Pr
 
     [Pricing](https://devwares.com/windframe/pricing): 20 website exports on the free plan
 
+-   [Launch48 Builder](https://galakurpi.github.io/launch48/builder.html) - No-code one-page website builder that runs entirely in your browser: pick a template, edit the text inline, and download a standalone HTML file you can host anywhere. Useful for putting a quick landing page in front of a side project in a couple of minutes without a build step or account.
+
+    Pricing: 100% free, no signup, nothing to install. Optional paid add-on if you'd rather have it deployed live for you.
+
 ### Reach
 
 #### Email on custom domain
